@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/DH.Core/DH.Core.csproj" />
+    <Project Path="src/DH.Demo/DH.Demo.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/DH.Tests/DH.Tests.csproj" />
+  </Folder>
+</Solution>
