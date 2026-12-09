@@ -2,6 +2,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\DH.Core\DH.Core.csproj" />
+    <ProjectReference Include="..\..\..\DES\src\DES.Core\DES.Core.csproj" />
   </ItemGroup>
 
   <PropertyGroup>
